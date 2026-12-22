@@ -50,6 +50,10 @@ The original Maven plugin for managing source-file license headers. It supports 
 
 ESP32 firmware for measuring camera shutter speeds — a project where photography and embedded engineering meet.
 
+### 📸 [MycilaShutterSpeedTester](https://mathieu.carbou.me/lightroom-s3-publisher/)
+
+Send finished Lightroom photos to your S3-compatible storage, including Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, Scaleway, and DigitalOcean Spaces.
+
 **Project:** [Documentation](https://mathieu.carbou.me/MycilaShutterSpeedTester) · [Source code](https://github.com/mathieucarbou/MycilaShutterSpeedTester)
 
 ### 🧩 The Mycila ecosystem
